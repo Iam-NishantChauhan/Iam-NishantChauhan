@@ -1,16 +1,16 @@
 [![MasterHead](https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/dempgi7-520f8d5f-63d4-4453-8822-dbc149ae27f8.gif?alt=media&token=91c0c7b2-93c3-4029-b011-1a8703c5730d)](https://rishavchanda.io)
 <h1 align="center">Hi 👋, I'm Nishant Chauhan</h1>
-<h3 align="center">A passionate Software Development Engineer from India.</h3>
+<h3 align="center">Software Engineer at Accenture.</h3>
 
 <img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=iam-nishantchauhan&label=Profile%20views&color=0e75b6&style=flat" alt="iam-nishantchauhan" /> </p>
 
-- 🌱 I’m currently learning **NextJs, Java**
+- 🌱 I’m currently learning **NextJs, Nodejs**
 
 - 👨‍💻 All of my projects are available at [https://main--nishant-personal-portfolio-site.netlify.app/](https://main--nishant-personal-portfolio-site.netlify.app/)
 
-- 💬 Ask me about **C++, SQL, react**
+- 💬 Ask me about **Reactjs, Nodejs, PostgresSQL,C++, C#, .Net, Azure, Azure Devops, CI/CD**
 
 - 📫 How to reach me **nishantpssn720@gmail.com**
 
@@ -31,9 +31,6 @@
 
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=iam-nishantchauhan&show_icons=true&locale=en&layout=compact" alt="iam-nishantchauhan" /></p>
-
-<div><p>&nbsp;<img align="left" src="https://github-readme-stats.vercel.app/api?username=iam-nishantchauhan&show_icons=true&locale=en" alt="iam-nishantchauhan" /></p></div>
-
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=iam-nishantchauhan&" alt="iam-nishantchauhan" /></p>
 
 
