@@ -8,7 +8,7 @@
 
 - 🌱 I’m currently learning **NextJs, Nodejs**
 
-- 👨‍💻 All of my projects are available at [https://main--nishant-personal-portfolio-site.netlify.app/](https://main--nishant-personal-portfolio-site.netlify.app/)
+- 👨‍💻 All of my projects are available at [My Work](https://portfolio-blue-beta-50.vercel.app/)
 
 - 💬 Ask me about **Reactjs, Nodejs, PostgresSQL,C++, C#, .Net, Azure, Azure Devops, CI/CD**
 
