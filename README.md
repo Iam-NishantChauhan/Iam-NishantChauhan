@@ -1,40 +1,88 @@
-[![MasterHead](https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/dempgi7-520f8d5f-63d4-4453-8822-dbc149ae27f8.gif?alt=media&token=91c0c7b2-93c3-4029-b011-1a8703c5730d)](https://rishavchanda.io)
-<h1 align="center">Hi 👋, I'm Nishant Chauhan</h1>
-<h3 align="center">Software Engineer at Accenture.</h3>
+<div align="center">
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Nishant+%F0%9F%91%8B;Full-stack+developer+in+the+making;I+automate+boring+things+%E2%9A%99%EF%B8%8F;Solving+DSA+one+problem+at+a+time" alt="Typing SVG" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=iam-nishantchauhan&label=Profile%20views&color=0e75b6&style=flat" alt="iam-nishantchauhan" /> </p>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Iam-NishantChauhan.Iam-NishantChauhan&left_color=gray&right_color=6C63FF" alt="views" />
 
-- 🌱 I’m currently learning **NextJs, Nodejs**
+</div>
 
-- 👨‍💻 All of my projects are available at [My Work](https://portfolio-blue-beta-50.vercel.app/)
+---
 
-- 💬 Ask me about **Reactjs, Nodejs, PostgresSQL,C++, C#, .Net, Azure, Azure Devops, CI/CD**
+### 🧑‍💻 About me
 
-- 📫 How to reach me **nishantpssn720@gmail.com**
+- 🎓 Learning and building with **React, Node.js, MongoDB**
+- 🔭 Currently working on **[LeetCode Sync](https://github.com/Iam-NishantChauhan/leetcode-sync-Automation)**: auto-syncs LeetCode solves to Google Sheets and GitHub
+- 🧩 Practicing **DSA** regularly on LeetCode
+- 🌱 Next up: browser extensions, system design basics
+- 💬 Ask me about: React, Express, OAuth, GitHub Actions
 
-- ⚡ Fun fact **I think I am funny af**
+### 🛠️ Tech stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/iam_nishanttt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="iam_nishanttt" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nishant-chauhan-75683320b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nishant-chauhan-75683320b" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/profile/nishantpssn720" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/nishantpssn720" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/_nishant_chauhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="_nishant_chauhan" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/iam_nishantchauhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="iam_nishantchauhan" height="30" width="40" /></a>
-</p>
+<div align="center">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=iam-nishantchauhan&show_icons=true&locale=en&layout=compact" alt="iam-nishantchauhan" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=iam-nishantchauhan&" alt="iam-nishantchauhan" /></p>
-
-
+</div>
 
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/nishant_22"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="nishant_22" /></a></p><br><br>
+### 📌 Featured project
+ 
+**🧩 LeetCode Sync** *(private repo)*
+A full-stack app that auto-syncs solved LeetCode problems to a personal Google Sheet and GitHub, with Google OAuth, MongoDB, encrypted token storage, and a 3-hourly GitHub Actions scheduler.
+`React` · `Node` · `Express` · `MongoDB` · `OAuth`
+ 
+> 🔒 Source is private for now. Happy to walk through it, just reach out!
+
+### 📊 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Iam-NishantChauhan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iam-NishantChauhan&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=Iam-NishantChauhan&theme=tokyonight&hide_border=true" alt="Streak" />
+
+</div>
+
+### 🧩 LeetCode
+
+<div align="center">
+
+<!-- Replace YOUR_LEETCODE_USERNAME -->
+<img height="200" src="https://leetcard.jacoblin.cool/_Nishant_Chauhan?theme=dark&font=Karla&ext=heatmap" alt="LeetCode stats" />
+
+</div>
+
+
+### 🌱 Currently learning
+ 
+`System Design basics` · `Browser extensions` · `Deployment & DevOps`
+
+### ⚡ Fun facts
+ 
+- 🧠 I'd rather automate a 5-minute task than do it twice
+- 🌙 Most of my commits happen late at night
+- ☕ Fuelled by chai, not coffee
+
+### 📫 Connect with me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishantchauhan22/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nishantpssn720@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/_Nishant_Chauhan)
+
+<br/>
+
+*"Automate the boring stuff, so you can focus on the interesting stuff."*
+
+</div>
