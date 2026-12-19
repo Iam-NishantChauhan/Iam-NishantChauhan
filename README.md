@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Nishant+%F0%9F%91%8B;Full-stack+developer+in+the+making;I+automate+boring+things+%E2%9A%99%EF%B8%8F;Solving+DSA+one+problem+at+a+time" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Nishant+%F0%9F%91%8B;Building+JobAgent+in+the+open;I+automate+boring+things+%E2%9A%99%EF%B8%8F;Solving+DSA+one+problem+at+a+time" alt="Hi, I’m Nishant. I build JobAgent and automate everyday tasks." />
 
 <img src="https://visitor-badge.laobi.icu/badge?page_id=Iam-NishantChauhan.Iam-NishantChauhan&left_color=gray&right_color=6C63FF" alt="views" />
 
@@ -8,18 +8,35 @@
 
 ---
 
+### 📌 Featured project · [JobAgent](https://github.com/Iam-NishantChauhan/Job-Agent-CLI)
+
+A remote Node.js and React job matched my skills, but I couldn’t apply from India. I updated JobAgent to check **where the employer hires** before ranking roles by skill.
+
+This open-source dashboard searches **160 company boards and 8 public job feeds** for remote work from India. It matches jobs to your resume locally, filters by experience and posting date, and can send the best new matches to Telegram.
+
+[**View source**](https://github.com/Iam-NishantChauhan/Job-Agent-CLI) · [**Download ZIP**](https://github.com/Iam-NishantChauhan/Job-Agent-CLI/archive/refs/tags/v1.0.0.zip) · [Setup guide](https://github.com/Iam-NishantChauhan/Job-Agent-CLI#install-and-run) · [MIT license](https://github.com/Iam-NishantChauhan/Job-Agent-CLI/blob/main/LICENSE)
+
+<a href="https://github.com/Iam-NishantChauhan/Job-Agent-CLI">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Iam-NishantChauhan/Job-Agent-CLI/v1.0.0/docs/dashboard.png">
+    <img src="https://raw.githubusercontent.com/Iam-NishantChauhan/Job-Agent-CLI/v1.0.0/docs/jobagent.gif" alt="JobAgent dashboard showing remote jobs, matched skills, and how to skip and restore a listing." width="100%">
+  </picture>
+</a>
+
 ### 🧑‍💻 About me
 
-- 🎓 Learning and building with **React, Node.js, MongoDB**
-- 🔭 Currently working on **[LeetCode Sync](https://github.com/Iam-NishantChauhan/leetcode-sync-Automation)**: auto-syncs LeetCode solves to Google Sheets and GitHub
-- 🧩 Practicing **DSA** regularly on LeetCode
-- 🌱 Next up: browser extensions, system design basics
-- 💬 Ask me about: React, Express, OAuth, GitHub Actions
+- 🔭 I build and maintain **[JobAgent](https://github.com/Iam-NishantChauhan/Job-Agent-CLI)** with Python, Flask, SQLite and JavaScript.
+- 🎓 I’m learning full-stack development with **React, Node.js and MongoDB**.
+- 🧩 I practice **data structures and algorithms** on LeetCode.
+- 💬 Ask me about React, Express, OAuth or GitHub Actions.
 
 ### 🛠️ Tech stack
 
 <div align="center">
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-182742?style=for-the-badge&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
@@ -32,15 +49,6 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
-
-
-### 📌 Featured project
- 
-**🧩 LeetCode Sync** *(private repo)*
-A full-stack app that auto-syncs solved LeetCode problems to a personal Google Sheet and GitHub, with Google OAuth, MongoDB, encrypted token storage, and a 3-hourly GitHub Actions scheduler.
-`React` · `Node` · `Express` · `MongoDB` · `OAuth`
- 
-> 🔒 Source is private for now. Happy to walk through it, just reach out!
 
 ### 📊 GitHub stats
 
@@ -57,7 +65,6 @@ A full-stack app that auto-syncs solved LeetCode problems to a personal Google S
 
 <div align="center">
 
-<!-- Replace YOUR_LEETCODE_USERNAME -->
 <img height="200" src="https://leetcard.jacoblin.cool/_Nishant_Chauhan?theme=dark&font=Karla&ext=heatmap" alt="LeetCode stats" />
 
 </div>
