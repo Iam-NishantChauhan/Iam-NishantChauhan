@@ -12,14 +12,14 @@
 
 A remote Node.js and React job matched my skills, but I couldn’t apply from India. I updated JobAgent to check **where the employer hires** before ranking roles by skill.
 
-This open-source dashboard searches **160 company boards and 8 public job feeds** for remote work from India. It matches jobs to your resume locally, filters by experience and posting date, and can send the best new matches to Telegram.
+JobAgent searches **160 company boards and 8 public feeds** for **on-site and hybrid jobs in India** and **remote roles open to applicants in India**. Choose any combination, match jobs to your resume locally and get optional Telegram alerts.
 
-[**View source**](https://github.com/Iam-NishantChauhan/Job-Agent-CLI) · [**Download ZIP**](https://github.com/Iam-NishantChauhan/Job-Agent-CLI/archive/refs/tags/v1.0.0.zip) · [Setup guide](https://github.com/Iam-NishantChauhan/Job-Agent-CLI#install-and-run) · [MIT license](https://github.com/Iam-NishantChauhan/Job-Agent-CLI/blob/main/LICENSE)
+[**View source**](https://github.com/Iam-NishantChauhan/Job-Agent-CLI) · [**Download ZIP**](https://github.com/Iam-NishantChauhan/Job-Agent-CLI/archive/refs/tags/v1.1.0.zip) · [Setup guide](https://github.com/Iam-NishantChauhan/Job-Agent-CLI#install-and-run) · [MIT license](https://github.com/Iam-NishantChauhan/Job-Agent-CLI/blob/main/LICENSE)
 
 <a href="https://github.com/Iam-NishantChauhan/Job-Agent-CLI">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Iam-NishantChauhan/Job-Agent-CLI/v1.0.0/docs/dashboard.png">
-    <img src="https://raw.githubusercontent.com/Iam-NishantChauhan/Job-Agent-CLI/v1.0.0/docs/jobagent.gif" alt="JobAgent dashboard showing remote jobs, matched skills, and how to skip and restore a listing." width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Iam-NishantChauhan/Job-Agent-CLI/v1.1.0/docs/dashboard.png">
+    <img src="https://raw.githubusercontent.com/Iam-NishantChauhan/Job-Agent-CLI/v1.1.0/docs/jobagent.gif" alt="JobAgent shows remote, hybrid and on-site work preferences and matches in India." width="100%">
   </picture>
 </a>
 
