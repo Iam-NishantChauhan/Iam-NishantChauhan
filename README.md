@@ -8,7 +8,9 @@
 
 ---
 
-### 📌 Featured project · [JobAgent](https://github.com/Iam-NishantChauhan/Job-Agent-CLI)
+### 📌 Featured projects
+
+#### [JobAgent](https://github.com/Iam-NishantChauhan/Job-Agent-CLI)
 
 A remote Node.js and React job matched my skills, but I couldn’t apply from India. I updated JobAgent to check **where the employer hires** before ranking roles by skill.
 
@@ -22,6 +24,10 @@ JobAgent searches **160 company boards and 8 public feeds** for **on-site and hy
     <img src="https://raw.githubusercontent.com/Iam-NishantChauhan/Job-Agent-CLI/v1.1.0/docs/jobagent.gif" alt="JobAgent shows remote, hybrid and on-site work preferences and matches in India." width="100%">
   </picture>
 </a>
+
+#### [JobAgent Pro](https://agensi.io/skills/jobagent-pro-india-job-search-resume-matching)
+
+I built a **Python skill for AI agents** and published it on the Agensi marketplace. It searches employer job boards, ranks openings against your resume and highlights skill gaps for each role. You can track applications locally and ask your agent what’s new since your last search.
 
 ### 🧑‍💻 About me
 
